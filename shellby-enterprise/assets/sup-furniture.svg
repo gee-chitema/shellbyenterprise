@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#EDE9E0"/>
+  <rect x="44" y="328" width="552" height="16" rx="4" fill="#D5CEC0"/>
+  <!-- Modular Oak Desk -->
+  <rect x="190" y="188" width="286" height="18" rx="4" fill="#B57B4C"/>
+  <rect x="208" y="206" width="14" height="122" fill="#13171C"/>
+  <rect x="444" y="206" width="14" height="122" fill="#13171C"/>
+  <!-- Desk Lamp & Screen -->
+  <rect x="280" y="108" width="106" height="66" rx="6" fill="#13171C"/>
+  <rect x="288" y="116" width="90" height="50" rx="2" fill="#FFFFFF"/>
+  <rect x="326" y="174" width="14" height="14" fill="#262E38"/>
+  <!-- Ergonomic Mesh Chair -->
+  <rect x="96" y="112" width="66" height="102" rx="18" fill="#1D232A"/>
+  <rect x="108" y="126" width="42" height="72" rx="10" fill="#2E3640"/>
+  <rect x="86" y="220" width="88" height="18" rx="7" fill="#C2592B"/>
+  <rect x="124" y="238" width="12" height="66" fill="#4D5560"/>
+  <path d="M84 328L130 300L176 328" stroke="#13171C" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Steel Filing Cabinet -->
+  <rect x="494" y="142" width="88" height="186" rx="6" fill="#FFFFFF" stroke="#C2BAB0" stroke-width="2"/>
+  <rect x="506" y="156" width="64" height="44" rx="3" fill="#F6F4EF" stroke="#DCD6CA" stroke-width="1.5"/>
+  <rect x="526" y="175" width="24" height="5" rx="2" fill="#235347"/>
+  <rect x="506" y="210" width="64" height="44" rx="3" fill="#F6F4EF" stroke="#DCD6CA" stroke-width="1.5"/>
+  <rect x="526" y="229" width="24" height="5" rx="2" fill="#235347"/>
+  <rect x="506" y="264" width="64" height="48" rx="3" fill="#F6F4EF" stroke="#DCD6CA" stroke-width="1.5"/>
+  <rect x="526" y="285" width="24" height="5" rx="2" fill="#C2592B"/>
+</svg>
